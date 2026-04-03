@@ -1,0 +1,54 @@
+<resources>
+    <!-- Login screen -->
+    <string name="login_title">SmartGuia</string>
+    <string name="login_subtitle">Seu guia de saúde inteligente</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_password_label">Senha</string>
+    <string name="login_button_enter">Entrar</string>
+    <string name="login_button_google">Entrar com Google</string>
+    <string name="login_forgot_password">Esqueceu a senha?</string>
+    <string name="login_create_account">Criar conta</string>
+    <string name="login_or_divider">ou</string>
+
+    <!-- Register screen -->
+    <string name="register_title">Criar conta</string>
+    <string name="register_subtitle">Comece sua jornada de saúde</string>
+    <string name="register_name_label">Nome completo</string>
+    <string name="register_email_label">Email</string>
+    <string name="register_password_label">Senha</string>
+    <string name="register_confirm_password_label">Confirmar senha</string>
+    <string name="register_button">Criar conta</string>
+    <string name="register_already_have_account">Já tem uma conta?</string>
+    <string name="register_sign_in">Entrar</string>
+    <string name="register_password_requirements">Mínimo 8 caracteres, com letra e número</string>
+
+    <!-- Forgot password screen -->
+    <string name="forgot_password_title">Recuperar senha</string>
+    <string name="forgot_password_subtitle">Digite seu email e enviaremos um link para redefinir sua senha.</string>
+    <string name="forgot_password_email_label">Email</string>
+    <string name="forgot_password_button">Enviar link de recuperação</string>
+    <string name="forgot_password_success_title">Email enviado!</string>
+    <string name="forgot_password_success_message">Verifique sua caixa de entrada e siga as instruções para redefinir sua senha.</string>
+    <string name="forgot_password_back_to_login">Voltar ao login</string>
+
+    <!-- Validation errors -->
+    <string name="error_invalid_email">Email inválido</string>
+    <string name="error_password_required">Senha é obrigatória</string>
+    <string name="error_name_required">Nome é obrigatório</string>
+    <string name="error_password_weak">Mínimo 8 caracteres, com letra e número</string>
+    <string name="error_passwords_mismatch">As senhas não coincidem</string>
+    <string name="error_invalid_credentials">Email ou senha incorretos</string>
+    <string name="error_email_already_in_use">Este email já está cadastrado</string>
+    <string name="error_network">Erro de conexão. Verifique sua internet.</string>
+    <string name="error_unknown">Ocorreu um erro. Tente novamente.</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_show_password">Mostrar senha</string>
+    <string name="accessibility_hide_password">Ocultar senha</string>
+    <string name="accessibility_navigate_back">Voltar</string>
+
+    <!-- Profile screen -->
+    <string name="profile_no_user">Nenhum usuário conectado</string>
+    <string name="profile_sign_out">Sair da conta</string>
+    <string name="profile_error_sign_out">Erro ao sair da conta. Tente novamente.</string>
+</resources>
